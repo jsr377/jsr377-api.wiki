@@ -9,7 +9,7 @@
 
 The goal of this specification is to define an API for common behavior shared by many desktop applications. Most applications require the following features
 
-* dependency injection (most likely via via JSR-330).
+* dependency injection (most likely via JSR-330).
 * common application structure.
 * application life-cycle.
 * localized resources.
